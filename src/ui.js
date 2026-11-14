@@ -4,8 +4,8 @@
 // // Les données viennent de data.js (la constante `creatures`).
 // // Écrivez votre code ici, fonctionnalité par fonctionnalité.
 // // Une carte GitHub Projects et au moins un commit par fonctionnalité.
-// loadData()
-let equipeMembers = []
+// loadDataEquipe()
+export let equipeMembers = []
 const typesCard={
   DARK:"./images/DARK.svg",
   LIGHT:"./images/LIGHT.svg",
@@ -650,11 +650,12 @@ export async function createPagination(array, start=0, limit=0){
 // }
 
 
-// function loadData() {
+// export function loadDataEquipe() {
 //   const savedTeam = localStorage.getItem("YoGiOh-team");
 //   if (savedTeam) {
-//     equipeMembers = JSON.parse(savedTeam);
+//     equipeMembers= JSON.parse(savedTeam);
 //   }
+// }
 //   // const savedCreatures = localStorage.getItem("yugioh-creatures");
 //   // if (savedCreatures) {
 //   //   creatures = JSON.parse(savedCreatures);

@@ -1,10 +1,9 @@
 
-import { creerCards, searchNom, filtreType, showtri, buttonsUpdate, createBtn, createPagination } from "./ui.js"
+import { creerCards, searchNom, filtreType, showtri, buttonsUpdate, createBtn, createPagination, equipeMembers} from "./ui.js"
 import { } from "./storage.js"
 import { loadData, getData, searchNameApi, filterTypeApi, filterAttributeApi } from "./services/api.js"
 
-// let arr1 = []
-// arr1 = await getData(0)
+
 
 
 const currentPage = window.location.pathname;
